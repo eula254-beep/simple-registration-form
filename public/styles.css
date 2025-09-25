@@ -1,0 +1,68 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4faf3;
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    height: 200vh;
+}
+
+/* Form container */
+.form-container {
+    background: #89e9a1;
+    /* white box */
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    /* fixed size */
+}
+
+/* Form title */
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* Input fields */
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+/* Checkbox and label */
+.form-container .checkbox {
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+/* Register button */
+.form-container button {
+    background-color: #28a745;
+    /* ✅ green */
+    color: rgb(237, 243, 237);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+
+    display: block;
+    margin: 15px auto;
+    /* centered */
+    width: auto;
+    /* shrink to text */
+}
+
+.form-container button:hover {
+    background-color: #218838;
+    /* darker green on hover */
+}

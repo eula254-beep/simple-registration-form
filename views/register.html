@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <h2>REGISTER HERE</h2>
+        <p>Please fill in your details below to create an account.</p>
+        <form action="/register" method="POST">
+            <label for="firstname">First Name</label>
+            <input type="text" id="firstname" name="firstname" placeholder="Enter First Name" required>
+            <label for="lastname">Last Name</label>
+            <input type="text" name="lastname" placeholder="Enter Last Name" required>
+            <label for="email">Email</label>
+            <input type="email" name="email" placeholder="Email" required>
+            <label for="password">Password</label>
+            <input type="password" name="password" placeholder="Password" required>
+            <input type="password" name="confirm" placeholder="Confirm Password" required>
+                       <label class="terms-label">
+                <input type="checkbox" name="terms" required>
+                I agree to the <a href="#">Terms of Use</a> & <a href="#">Privacy Policy</a>
+            </label>
+               <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+
+</html>
